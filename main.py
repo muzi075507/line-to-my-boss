@@ -14,6 +14,7 @@ LINES = [
     "This meeting could have been an email, the email could have been a no, and the no could have been my whole personality by now.",
     "I love how 'we're a family here' only appears right before unpaid overtime and never at salary reviews.",
     "Your feedback sandwich had no filling, just two slices of 'per my last email' and a pickle of 'synergy.'",
+    "You scheduled a meeting about too many meetings, at 5:30pm, with a pre-read longer than my contract.",
 ]
 
 
